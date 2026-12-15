@@ -53,11 +53,6 @@
 
 </div>
 
-| Project | Description | Tech |
-|---|---|---|
-| 🪶 [Crimson-Plume](https://github.com/atena-bagdeli/Crimson-Plume) | A simple game, a world full of stories | `GDScript` `Godot` |
-| 🗡️ [Greedy-knight](https://github.com/atena-bagdeli/Greedy-knight) | Just Collect the Coins! | `GDScript` `Godot` |
-
 ---
 
 ## 📊 GitHub Stats
