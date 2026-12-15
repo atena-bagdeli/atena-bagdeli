@@ -15,12 +15,10 @@
 
 ## 🌷 About Me
 
-- 🎮 I make games with **Godot** and **GDScript**
-- 📖 I love building small worlds with big stories
-- 🎯 Currently focusing on → *your current project*
-- 🌱 Currently learning → *something new you're exploring*
-- 💬 Ask me about → game development, Godot, GDScript
-- ✨ Fun fact → *write something fun about yourself*
+- 🎮 I create games using **Godot** and **GDScript**.
+- 📖 I love creating small worlds with big stories.
+- 💬 Ask me about **game development, Godot, GDScript, or pretty much anything related to computers!**
+- ✨ Fun fact: **I have a cat!** 🐈
 
 ---
 
