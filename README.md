@@ -32,7 +32,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-DB7093?style=for-the-badge&logo=github&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-FF69B4?style=for-the-badge&logo=html5&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-FF85A2?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-E75480?style=for-the-badge&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-FFC0CB?style=for-the-badge&logo=figma&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-D6336C?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
