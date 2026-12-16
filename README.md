@@ -58,8 +58,16 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=atena-bagdeli&show_icons=true&hide_border=true&bg_color=FBEFEF&title_color=A65F70&icon_color=A65F70&text_color=5A3A40&ring_color=A65F70" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atena-bagdeli&layout=compact&hide_border=true&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40" />
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img width="400" height="195" src="https://github-readme-stats.vercel.app/api?username=atena-bagdeli&show_icons=true&hide_border=true&card_width=400&bg_color=FBEFEF&title_color=A65F70&icon_color=A65F70&text_color=5A3A40&ring_color=A65F70" />
+    </td>
+    <td align="center" valign="middle">
+      <img width="400" height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atena-bagdeli&layout=donut&hide_border=true&card_width=400&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40" />
+    </td>
+  </tr>
+</table>
 
 </div>
 
