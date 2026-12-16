@@ -49,6 +49,9 @@
 <a href="https://github.com/atena-bagdeli/Greedy-knight">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=Greedy-knight&hide_border=true&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
 </a>
+<a href="https://github.com/atena-bagdeli/Personal-Finance-Tracker">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=Personal-Finance-Tracker&hide_border=true&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
+</a>
 
 </div>
 
