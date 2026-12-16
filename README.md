@@ -45,17 +45,17 @@
 <div align="center">
 
 <a href="https://github.com/atena-bagdeli/Crimson-Plume">
-  <img width="400" height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=Crimson-Plume&hide_border=true&card_width=400&description_lines_count=2&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
+  <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=Crimson-Plume&hide_border=true&card_width=400&description_lines_count=2&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
 </a>
 <a href="https://github.com/atena-bagdeli/Greedy-knight">
-  <img width="400" height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=Greedy-knight&hide_border=true&card_width=400&description_lines_count=2&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
+  <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=Greedy-knight&hide_border=true&card_width=400&description_lines_count=2&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
 </a>
 <br/>
 <a href="https://github.com/atena-bagdeli/Personal-Finance-Tracker">
-  <img width="400" height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=Personal-Finance-Tracker&hide_border=true&card_width=400&description_lines_count=2&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
+  <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=Personal-Finance-Tracker&hide_border=true&card_width=400&description_lines_count=2&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
 </a>
 <a href="https://github.com/atena-bagdeli/calculator">
-  <img width="400" height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=calculator&hide_border=true&card_width=400&description_lines_count=2&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
+  <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=calculator&hide_border=true&card_width=400&description_lines_count=2&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
 </a>
 
 </div>
