@@ -27,15 +27,20 @@
 
 <div align="center">
 
-![Godot](https://img.shields.io/badge/Godot-FF69B4?style=for-the-badge&logo=godotengine&logoColor=white)
-![GDScript](https://img.shields.io/badge/GDScript-C71585?style=for-the-badge&logo=godotengine&logoColor=white)
-![Git](https://img.shields.io/badge/Git-E75480?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-DB7093?style=for-the-badge&logo=github&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-FF69B4?style=for-the-badge&logo=html5&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FF85A2?style=for-the-badge&logo=python&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-FFC0CB?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-D6336C?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
+![Godot](https://img.shields.io/badge/Godot-A65F70?style=for-the-badge&logo=godotengine&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-A65F70?style=for-the-badge&logo=godotengine&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-C48A93?style=for-the-badge&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-C48A93?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-C48A93?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-C48A93?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-C48A93?style=for-the-badge&logo=dart&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-C48A93?style=for-the-badge&logo=html5&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-8C4A5A?style=for-the-badge&logo=flutter&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-8C4A5A?style=for-the-badge&logo=wordpress&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-8C4A5A?style=for-the-badge&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-7A3E4D?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-7A3E4D?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-7A3E4D?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 </div>
 
 ---
