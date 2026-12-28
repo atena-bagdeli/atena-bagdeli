@@ -8,6 +8,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=atena-bagdeli&color=A65F70&style=for-the-badge&label=PROFILE+VIEWS)
 ![Followers](https://img.shields.io/github/followers/atena-bagdeli?style=for-the-badge&color=DDAEAD&logo=github&logoColor=white)
+![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fatena-bagdeli&query=%24.public_repos&label=Repositories&style=for-the-badge&color=DDAEAD&logo=github&logoColor=white)
 
 </div>
 
@@ -42,35 +43,13 @@
 
 ## 🎀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/atena-bagdeli/Crimson-Plume">
-  <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=Crimson-Plume&hide_border=true&card_width=400&description_lines_count=2&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
-</a>
-<a href="https://github.com/atena-bagdeli/Greedy-knight">
-  <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=Greedy-knight&hide_border=true&card_width=400&description_lines_count=2&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
-</a>
-<br/>
-<a href="https://github.com/atena-bagdeli/Personal-Finance-Tracker">
-  <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=Personal-Finance-Tracker&hide_border=true&card_width=400&description_lines_count=2&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
-</a>
-<a href="https://github.com/atena-bagdeli/calculator">
-  <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=atena-bagdeli&repo=calculator&hide_border=true&card_width=400&description_lines_count=2&bg_color=FBEFEF&title_color=A65F70&text_color=5A3A40&icon_color=A65F70" />
-</a>
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img width="400" height="195" src="https://github-readme-stats.vercel.app/api?username=atena-bagdeli&show_icons=true&hide_border=true&card_width=400&bg_color=00000000&title_color=A65F70&icon_color=A65F70&text_color=FBEFEF&ring_color=A65F70" />
-<img width="400" height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atena-bagdeli&layout=donut&hide_border=true&card_width=400&bg_color=00000000&title_color=A65F70&text_color=FBEFEF" />
-
-</div>
-
+| Project | Description | Tech |
+|---|---|---|
+|  [Crimson-Plume](https://github.com/atena-bagdeli/Crimson-Plume) | A Simple Game, A World Full of Stories | `GDScript` `Godot` |
+|  [Greedy-knight](https://github.com/atena-bagdeli/Greedy-knight) | Dont be Greedy | `GDScript` `Godot` |
+|  [Personal-Finance-Tracker](https://github.com/atena-bagdeli/Personal-Finance-Tracker) | Personal finance app: income & expenses, charts, installment reminders | `Flutter` `Dart` |
+|  [calculator](https://github.com/atena-bagdeli/calculator) | Calculator built with HTML, CSS and JavaScript | `HTML` `CSS` `JavaScript` |
+|  [mio](https://github.com/atena-bagdeli/mio) | A music player app | `Flutter` `Dart` |
 ---
 
 ## 🤝 Let's Connect
