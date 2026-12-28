@@ -40,7 +40,6 @@
 ![Figma](https://img.shields.io/badge/Figma-8C4A5A?style=for-the-badge&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-7A3E4D?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-7A3E4D?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-7A3E4D?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 </div>
 
 ---
